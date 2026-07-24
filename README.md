@@ -19,10 +19,9 @@ Besides serving as a useful utility, the plugin is intentionally written to be e
 ## File Structure
 
 ```
-plugins/
-└── uptime/
-    ├── plugin.py
-    └── plugin.json
+uptime/
+├── plugin.py
+└── plugin.json
 ```
 
 ## File Descriptions
