@@ -40,7 +40,7 @@ def setup(api: PluginAPI) -> None:
         embed.add_field(name="Status", value=describe_status(api.bot), inline=True)
         embed.add_field(name="Platform", value=platform_text, inline=True)
         embed.add_field(name="Ping", value=f"{round(api.bot.latency * 1000)} ms", inline=True)
-        await interaction.response.send_message(embed=embed, ephemeral=True)
+        await interaction.response.send_message(embed=embed, ephemeral=False)
 
 
 def format_duration(duration: timedelta) -> str:
