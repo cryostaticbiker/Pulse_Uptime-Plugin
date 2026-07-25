@@ -1,0 +1,9 @@
+{
+  "id": "uptime",
+  "name": "Uptime",
+  "version": "1.0.0",
+  "framework_version": ">=0.1,<1.0",
+  "description": "Example plugin that shows Pulse uptime, status, platform presence, and ping.",
+  "author": "Pulse Maintainers",
+  "dependencies": []
+}
