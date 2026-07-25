@@ -6,4 +6,5 @@
   "description": "Example plugin that shows Pulse uptime, status, platform presence, and ping.",
   "author": "Pulse Maintainers",
   "dependencies": []
+  "package_url": "https://cryostaticbiker.github.io/Pulse_Uptime-Plugin/plugin.py"
 }
